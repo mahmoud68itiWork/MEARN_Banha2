@@ -1,0 +1,6 @@
+node_module
+*.pdf
+test.txt
+
+!file4.pdf
+!test.pdf
